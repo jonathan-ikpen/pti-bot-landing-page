@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PTI AI Assistant - Petroleum Training Institute</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <!-- Sidebar Navigation -->
+    <div class="sidebar" id="sidebar">
+        <button class="sidebar-close" id="sidebarClose">
+            <i class="fas fa-times"></i>
+        </button>
+        <ul class="sidebar-menu">
+            <li><a href="#cs-department">CS Department</a></li>
+            <li><a href="#admissions">Admissions</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="https://ptichatbot.streamlit.app/" target="_blank">AI Assistant</a></li>
+        </ul>
+    </div>
+    
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Header Section -->
+<header>
+    <div class="container">
+        <div class="top-header">
+          <div class="logo">
+  <a href="https://pti.edu.ng" target="_blank">
+    <img src="Images/logo.jpg"
+         alt="PTI Logo"
+         class="pti-logo"
+         onerror="this.src='https://via.placeholder.com/70x70/0047AB/ffffff?text=PTI'">
+  </a>
+
+  <div class="logo-text">
+    <!-- short title for small screens -->
+    <span class="short-title" aria-hidden="true">PTI</span>
+
+    <!-- full title for desktop/tablet -->
+    <h1 class="full-title">Petroleum Training Institute</h1>
+
+    <!-- subtitle -->
+    <span class="subtitle">Official AI Chat Assistant</span>
+  </div>
+</div>
+
+        </div>
+    </div>
+    
+    <nav>
+        <div class="container">
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#cs-department" target="_blank">CS Department</a></li>
+                <li><a href="#admissions" target="_blank">Admissions</a></li>
+                <li><a href="#faq" target="_blank">FAQ</a></li>
+                <li><a href="https://ptichatbot.streamlit.app/" target="_blank">AI Assistant</a></li>
+                
+            </ul>
+        </div>
+    </nav>
+</header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Institute ChatBot Assistant</h2>
+                <p>Your 24/7 virtual assistant for information about Petroleum Training Institute. Get instant answers to your questions about programs, admissions, campus life, and more.</p>
+                <a href="https://ptichatbot.streamlit.app/" target="_blank" class="btn btn-chat">Start Chatting Now</a>
+                <a href="#features" class="btn">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Links Section -->
+    <section class="quick-links">
+        <div class="container">
+            <div class="quick-links-container">
+                <div class="quick-link-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Admissions Info</h3>
+                    <p>Kickstart your journey at PTI with a seamless admission process. Stay updated on dates, requirements, and procedures.</p>
+                    <a href="#admissions" target="_blank" class="btn">Learn More</a>
+                </div>
+                <div class="quick-link-item">
+                    <i class="fas fa-book"></i>
+                    <h3>Programs</h3>
+                    <p>Explore a wide range of programs designed to equip you with practical skills and career-ready knowledge.</p>
+                    <a href="#programs"  class="btn">View Programs</a>
+                </div>
+               <div class="quick-link-item">
+    <i class="fas fa-newspaper"></i>
+    <h3>News & Events</h3>
+    <p>Stay updated with the latest happenings, achievements, and announcements from the Computer Science Department.</p>
+    <a href="#news" class="btn">View News</a>
+</div>
+
+                <div class="quick-link-item">
+                    <i class="fas fa-building fa-3x mb-3 text-info"></i>
+                    <h3>Facilities</h3>
+                    <p>PTI provides modern classrooms, labs, hostels, and a digital library to support your academic journey.</p>
+                    <a href="#facilities" target="_blank" class="btn">View Facilities</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+        <!-- CS Department Section -->
+    <section class="cs-department" id="cs-department">
+        <div class="container">
+            <h2 class="section-title">Computer Science Department</h2>
+            <p>The Computer Science Department at PTI equips students with practical and theoretical knowledge in 
+               <strong>Software Development, ICT, Networking, Systems Administration, and Emerging Technologies</strong>. 
+               We offer both ND and HND programs, designed to prepare graduates for the fast-evolving digital world.</p>
+
+            <div class="mission-vision">
+                <div>
+                    <h3 class="card-title">Our Mission</h3>
+                    <p>To produce highly skilled computer professionals capable of solving real-world problems 
+                       through innovative technologies and practical applications.</p>
+                </div>
+                <div>
+                    <h3 class="card-title">Our Vision</h3>
+                    <p>To be a center of excellence in computing, driving innovation, research, and digital 
+                       transformation in Nigeria and beyond.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programmes Offered Section -->
+    <section class="programmes" id="programs">
+        <div class="container">
+            <h2 class="section-title">Programmes Offered</h2>
+            <div class="programme-list">
+                <div class="programme-card">
+                    <h3 class="card-title">ND Computer Science</h3>
+                    <p><strong>Duration:</strong> 2 years (Full-Time)<br>
+                       <strong>Credential:</strong> National Diploma (ND)<br>
+                       <strong>Specializations:</strong> Software Development, Networking, ICT Support</p>
+                </div>
+                <div class="programme-card">
+                    <h3 class="card-title">HND Computer Science</h3>
+                    <p><strong>Duration:</strong> 2 years (Full-Time / Part-Time)<br>
+                       <strong>Credential:</strong> Higher National Diploma (HND)<br>
+                       <strong>Specializations:</strong> Advanced Software Engineering, Networking & Systems</p>
+                </div>
+                <div class="programme-card">
+                    <h3 class="card-title">Short Courses</h3>
+                    <p><strong>Duration:</strong> 3–6 months (Part-Time)<br>
+                       <strong>Credential:</strong> Certificate of Completion<br>
+                       <strong>Focus Areas:</strong> Web Development, Cybersecurity, Database Management</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission Information Section -->
+    <section class="admission-info" id="admissions">
+        <div class="container">
+            <h2 class="section-title">Admission Information</h2>
+            <p>Admission into the Computer Science Department follows PTI’s general guidelines. Applicants are 
+               required to meet entry requirements set by JAMB and PTI, including five O’Level credits (English, 
+               Mathematics, and relevant science subjects).</p>
+            <p><strong>ND:</strong> JAMB UTME score & PTI screening.<br>
+               <strong>HND:</strong> ND in Computer Science (Lower Credit or above) + Industrial Training experience.<br>
+               <strong>Short Courses:</strong> Open to professionals and students seeking additional skills.</p>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section class="facilities" id="facilities">
+        <div class="container">
+            <h2 class="section-title">Facilities</h2>
+            <div class="facility-grid">
+                <div class="facility-item">🌐 Modern Computer Labs</div>
+                <div class="facility-item">💡 Digital Library & e-Resources</div>
+                <div class="facility-item">🔒 Networking & Cybersecurity Lab</div>
+                <div class="facility-item">👩‍🏫 Experienced Faculty</div>
+                <div class="facility-item">🏠 Student Hostels & Wi-Fi</div>
+                <div class="facility-item">⚙️ Industry Partnerships & Projects</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose PTI CS Section -->
+<section class="why-choose">
+    <div class="container">
+        <h2 class="section-title">Why Choose PTI Computer Science?</h2>
+        <div class="reasons">
+            <div class="reason-card">
+                <i class="fas fa-laptop-code" style="color: #000;"></i>
+                <h3>Practical Training</h3>
+                <p>Hands-on learning with real-world projects in programming, networking, and systems.</p>
+            </div>
+            <div class="reason-card">
+                <i class="fas fa-users" style="color: #000;"></i>
+                <h3>Expert Faculty</h3>
+                <p>Learn from experienced lecturers and industry professionals who guide your growth.</p>
+            </div>
+            <div class="reason-card">
+                <i class="fas fa-network-wired" style="color: #000;"></i>
+                <h3>Modern Facilities</h3>
+                <p>Access state-of-the-art computer labs, digital libraries, and a new networking & cybersecurity lab.</p>
+            </div>
+            <div class="reason-card">
+                <i class="fas fa-briefcase" style="color: #000;"></i>
+                <h3>Career Opportunities</h3>
+                <p>Our graduates excel in top industries, from oil & gas IT support to software development and tech startups.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="faq" id="faq">
+    <div class="container">
+        <h2 class="section-title">Frequently Asked Questions (FAQ)</h2>
+        <div class="faq-list">
+            <div class="faq-item">
+                <h3>What are the admission requirements?</h3>
+                <p>Five O’Level credits including Mathematics, English, and science subjects. UTME/JAMB required for ND.</p>
+            </div>
+            <div class="faq-item">
+                <h3>What programmes are offered?</h3>
+                <p>ND and HND in Computer Science, plus professional short courses in ICT, Web Development, and Cybersecurity.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Does PTI CS provide industrial training opportunities?</h3>
+                <p>Yes, students undergo SIWES and industry placements to gain practical work experience.</p>
+            </div>
+            <div class="faq-item">
+                <h3>What career paths can graduates pursue?</h3>
+                <p>Software engineering, system administration, database management, IT consulting, cybersecurity, and more.</p>
+            </div>
+        </div>
+        <p class="chat-prompt">
+            💬 Still have questions? Visit our <a href="https://ptichatbot.streamlit.app/" target="_blank">AI Chat Assistant</a> for instant answers.
+        </p>
+    </div>
+</section>
+
+
+    <!-- News Section -->
+    <section class="news" id="news">
+        <div class="container">
+            <h2 class="section-title">Latest News & Events</h2>
+            <div class="news-list">
+                <article class="news-item">
+                    <h3>PTI CS Students Win National Hackathon</h3>
+                    <p>Our HND students emerged winners in the 2024 ICT National Hackathon, showcasing their 
+                       innovation in AI and software solutions.</p>
+                </article>
+                <article class="news-item">
+                    <h3>New Networking Lab Commissioned</h3>
+                    <p>The Computer Science Department recently launched a state-of-the-art networking lab to 
+                       support advanced studies and research.</p>
+                </article>
+                <article class="news-item">
+                    <h3>Upcoming Admission Screening</h3>
+                    <p>Applications for the next academic session are now open. Ensure you meet all 
+                       requirements before applying.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <h2 class="section-title">AI Assistant Features</h2>
+            <div class="features-container">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>24/7 Availability</h3>
+                    <p>Get answers to your questions anytime, day or night, even outside office hours.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Instant Information</h3>
+                    <p>Quick access to information about programs, admissions, fees, and campus facilities.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-list-alt"></i>
+                    </div>
+                    <h3>Application Guidance</h3>
+                    <p>Step-by-step assistance with the application process for new students.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How To Use The AI Assistant</h2>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Access The AI Assistant</h3>
+                    <p>Click on the "Start Chatting Now" button to open the AI Assistant chat interface.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Ask Your Question</h3>
+                    <p>Type your question about PTI programs, admissions, or any other inquiry.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Get Instant Help</h3>
+                    <p>Receive immediate answers and guidance from our AI assistant.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Users Are Saying</h2>
+            <div class="testimonial-container">
+                <div class="testimonial">
+                    <div class="testimonial-text">
+                        "The AI Assistant helped me understand the admission process for the Petroleum Engineering program. It was incredibly helpful!"
+                    </div>
+                    <div class="testimonial-author">- James, Prospective Student</div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-text">
+                        "I got instant information about semester registration deadlines without having to call the administration office."
+                    </div>
+                    <div class="testimonial-author">- Sarah, Current Student</div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-text">
+                        "As an international student, the AI Assistant provided clear information about visa requirements and accommodation options."
+                    </div>
+                    <div class="testimonial-author">- Chinedu, International Applicant</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Get Your Questions Answered?</h2>
+            <p>Try our AI chat assistant today for instant assistance with all your PTI-related inquiries</p>
+            <a href="https://ptichatbot.streamlit.app/" target="_blank" class="btn btn-chat">Launch PTI AI Chat Assistant</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home" target="_blank">Home</a></li>
+                        <li><a href="#cs-department" target="_blank">CS Department</a></li>
+                        <li><a href="#programs" target="_blank">Academic Programs</a></li>
+                        <li><a href="#admissions" target="_blank">Admissions</a></li>
+                        <li><a href="#facilities" target="_blank">Facilities</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>AI Assistant Resources</h3>
+                    <ul>
+                        <li><a href="https://ptichatbot.streamlit.app/" target="_blank">Access AI Assistant</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                    </ul>
+                </div>
+               
+                <div class="footer-col">
+                    <h3>Contact PTI</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Petroleum Training Institute, Effurun, Delta State</li>
+                        <li>
+  <i class="fas fa-envelope"></i> 
+  <a href="mailto:info@pti.edu.ng">info@pti.edu.ng</a>
+</li>
+
+                        <li><i class="fas fa-globe"></i> <a href="https://pti.edu.ng" target="_blank">www.pti.edu.ng</a></li>
+                    </ul>
+                    
+                    <div class="footer-social">
+                        <h3>Follow Us</h3>
+                        <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f" style="color: blue;"></i></a>
+                        <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter" style="color: #000;"></i></a>
+                        <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin-in" style="color: blue;"></i></a>
+                        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram" style="color: rgb(190, 10, 10);"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Petroleum Training Institute. All rights reserved. | <a href="https://pti.edu.ng" target="_blank" style="color: #000;">Official Website</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple JavaScript for demonstration purposes
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile menu toggle
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const sidebar = document.getElementById('sidebar');
+            const sidebarClose = document.getElementById('sidebarClose');
+            const overlay = document.getElementById('overlay');
+            
+            mobileMenuBtn.addEventListener('click', function() {
+                sidebar.classList.add('active');
+                overlay.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            });
+            
+            sidebarClose.addEventListener('click', function() {
+                sidebar.classList.remove('active');
+                overlay.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            });
+            
+            overlay.addEventListener('click', function() {
+                sidebar.classList.remove('active');
+                overlay.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            });
+            
+            // Highlight current page in navigation
+            const currentPage = window.location.pathname.split('/').pop();
+            const navLinks = document.querySelectorAll('.nav-menu a');
+            
+            navLinks.forEach(link => {
+                if (link.getAttribute('href') === currentPage || 
+                   (currentPage === '' && link.getAttribute('href') === 'index.html')) {
+                    link.style.backgroundColor = '#00264d';
+                }
+            });
+            
+            // Add animation to quick links on hover
+            const quickLinks = document.querySelectorAll('.quick-link-item');
+            quickLinks.forEach(link => {
+                link.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-5px)';
+                    this.style.transition = 'transform 0.3s';
+                });
+                
+                link.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                });
+            });
+            
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 100,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

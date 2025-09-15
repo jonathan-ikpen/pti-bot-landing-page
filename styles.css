@@ -1,0 +1,528 @@
+/* -------------------------
+   Base / Reset
+   ------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f5f5f5;
+  color: #333;
+  line-height: 1.6;
+  position: relative;
+  min-height: 100vh;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* -------------------------
+   Header
+   ------------------------- */
+header {
+  background-color: #28a745;
+  color: white;
+  padding: 10px 0;
+  position: relative;
+}
+
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.pti-logo,
+.logo img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin-right: 15px;
+  overflow: hidden;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0; /* allows proper truncation inside flex containers */
+}
+
+.logo-text h1 {
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.logo-text span {
+  font-size: 14px;
+}
+
+/* short title for mobile (hidden by default) */
+.logo-text .short-title {
+  display: none;
+}
+
+/* right side header helpers */
+.header-right {
+  display: flex;
+  align-items: center;
+}
+
+/* hamburger (hidden on desktop) */
+.mobile-menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* -------------------------
+   Sidebar
+   ------------------------- */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -300px;
+  width: 300px;
+  height: 100%;
+  background-color: #28a745;
+  z-index: 1000;
+  transition: left 0.3s ease;
+  overflow-y: auto;
+  padding-top: 60px;
+}
+
+.sidebar.active { left: 0; }
+
+.sidebar-close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.sidebar-menu { list-style: none; }
+
+.sidebar-menu li {
+  border-bottom: 1px solid #00264d;
+}
+
+.sidebar-menu a {
+  color: white;
+  text-decoration: none;
+  padding: 15px 20px;
+  display: block;
+  transition: background 0.3s;
+}
+
+.sidebar-menu a:hover { background-color: #218838; }
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  z-index: 999;
+  display: none;
+}
+.overlay.active { display: block; }
+
+/* -------------------------
+   Navigation
+   ------------------------- */
+nav { background-color: #28a745; }
+
+.nav-menu {
+  display: flex;
+  justify-content: space-evenly; /* evenly distribute links */
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.nav-menu li { position: relative; flex: 1; text-align: center; }
+
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+  padding: 15px 20px;
+  display: block;
+  transition: background 0.3s;
+}
+
+.nav-menu a:hover { background-color: #218838; }
+
+/* -------------------------
+   Hero
+   ------------------------- */
+.hero {
+  height: 500px;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('Images/hero-img.jpg');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-content { width: 100%; }
+
+.hero-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background-color: #28a745;
+  color: white;
+  padding: 12px 30px;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: background 0.3s;
+  margin: 5px;
+}
+.btn:hover { background-color: #218838; }
+
+.btn-chat { background-color: #28a745; }
+.btn-chat:hover { background-color: #218838; }
+
+/* -------------------------
+   Quick Links / Sections
+   ------------------------- */
+.quick-links { background-color: #e6f0ff; padding: 30px 0; }
+
+.quick-links-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.quick-link-item {
+  text-align: center;
+  width: 200px;
+  margin: 15px;
+}
+
+.quick-link-item i {
+  font-size: 40px;
+  color: #000;
+  margin-bottom: 15px;
+}
+
+/* Features */
+.features-section { padding: 50px 0; }
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #000;
+}
+
+.features-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.feature-card {
+  width: calc(33.33% - 20px);
+  margin-bottom: 30px;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.feature-icon { font-size: 50px; color: #000; margin-bottom: 20px; }
+
+/* How it works */
+.how-it-works { padding: 50px 0; background-color: #e6f0ff; }
+
+.steps-container { display:flex; justify-content: space-around; flex-wrap: wrap; }
+
+.step { width: 250px; text-align:center; margin: 20px; }
+
+.step-number {
+  display:flex; justify-content:center; align-items:center;
+  width:60px; height:60px; background-color:#000; color:#fff;
+  border-radius:50%; font-size:24px; font-weight:bold; margin:0 auto 20px;
+}
+
+/* Testimonials */
+.testimonials { padding: 50px 0; }
+
+.testimonial-container { display:flex; flex-wrap:wrap; justify-content:center; }
+
+.testimonial {
+  width: 300px; background: white; border-radius:8px; padding:20px; margin:15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.testimonial-text { font-style: italic; margin-bottom: 15px; }
+.testimonial-author { font-weight: bold; color: #000; }
+
+/* CTA */
+.cta-section {
+  padding: 80px 0;
+  background: linear-gradient(rgba(40,167,69,0.9), rgba(40,167,69,0.9)), url('https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?auto=format&fit=crop&w=1350&q=80');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+}
+
+/* Footer */
+footer { background-color: #fff; color: #000; padding: 50px 0 20px; }
+
+.footer-container { display:flex; flex-wrap:wrap; justify-content: space-between; }
+
+.footer-col { width: calc(25% - 30px); margin-bottom: 30px; }
+
+.footer-col h3 { margin-bottom:20px; font-size:18px; }
+
+.footer-col ul { list-style:none; }
+.footer-col ul li { margin-bottom:10px; }
+
+.footer-col ul li a { color:#000; text-decoration:none; transition: color .3s; }
+.footer-col ul li a:hover { color:#ccc; }
+
+.footer-social { margin-top:20px; }
+.footer-social a { color:white; margin-right:15px; font-size:20px; }
+
+.footer-bottom {
+  text-align:center;
+  padding-top:20px;
+  border-top: 1px solid #28a745;
+  margin-top:30px;
+}
+
+/* Utility */
+.card-title { text-align: center; }
+
+/* -------------------------
+   Other content sections (CS Dept, Programmes, News, Facilities, FAQ)
+   ------------------------- */
+.cs-department { padding: 60px 0; background: #fff; }
+.cs-department p { text-align:center; max-width:900px; margin:0 auto 30px; }
+
+.mission-vision {
+  display:flex; flex-wrap:wrap; gap:20px; justify-content:center;
+}
+.mission-vision div {
+  flex: 1 1 300px; background:#e6f0ff; padding:20px; border-radius:8px;
+}
+
+/* Programmes */
+.programmes { padding:60px 0; background:#f9f9f9; }
+.programme-list { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+.programme-card {
+  flex:1 1 300px; background:#fff; padding:20px; border-radius:8px;
+  box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Admission info */
+.admission-info { padding:60px 0; background:#fff; text-align:center; }
+.admission-info p { max-width:800px; margin:10px auto; }
+
+/* Facilities */
+.facilities { padding:60px 0; background:#e6f0ff; }
+.facility-grid {
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap:20px;
+  text-align:center;
+}
+.facility-item { background:#fff; padding:20px; border-radius:8px; font-weight:bold; }
+
+/* News */
+.news { padding:60px 0; background:#fff; }
+.news-list { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+.news-item {
+  flex:1 1 300px; background:#f9f9f9; padding:20px; border-radius:8px;
+  box-shadow:0 4px 6px rgba(0,0,0,0.1);
+}
+.news-item h3 { margin-bottom:10px; }
+
+/* Why Choose PTI */
+.why-choose { padding:60px 0; background:#f9f9f9; text-align:center; }
+.reasons { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+.reason-card {
+  flex:1 1 250px; background:#fff; padding:20px; border-radius:10px;
+  box-shadow:0 4px 6px rgba(0,0,0,0.1);
+}
+.reason-card i { font-size:2rem; color:#0066cc; margin-bottom:10px; }
+
+/* FAQ */
+.faq { padding:60px 0; background:#fff; }
+.faq-list { max-width:800px; margin:0 auto; }
+.faq-item { margin-bottom:20px; border-bottom:1px solid #eee; padding-bottom:10px; }
+.faq-item h3 { font-size:1.2rem; color:#000; }
+.chat-prompt { margin-top:30px; font-weight:bold; text-align:center; }
+.chat-prompt a { color: #218838; text-decoration: underline; }
+
+/* -------------------------
+   Responsive: medium / tablet
+   ------------------------- */
+@media (max-width: 992px) {
+  .feature-card { width: calc(50% - 20px); }
+  .footer-col { width: calc(50% - 30px); }
+}
+
+/* -------------------------
+   Responsive: small / mobile
+   Consolidated mobile rules to avoid repetition
+   ------------------------- */
+@media (max-width: 768px) {
+
+  /* Header layout */
+  .top-header {
+    flex-direction: row;        /* keep logo & text on one row (left) */
+    justify-content: flex-start;
+    align-items: center;
+    gap: 6px;                   /* smaller gap for compact layout */
+    padding: 6px 0;
+    position: relative;         /* so hamburger sits inside header */
+  }
+
+  /* logo + text */
+  .logo {
+    display:flex;
+    align-items:center;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  /* smaller round logo on mobile */
+  .logo img,
+  .pti-logo {
+    width: 48px;
+    height: 48px;
+    border-radius: 50% !important;
+    object-fit: cover;
+    display:block;
+    flex: 0 0 48px;
+    margin-right: 6px;
+  }
+
+  /* logo-text becomes a small vertical stack (PTI above subtitle) */
+  .logo-text {
+    min-width: 0;
+    max-width: calc(100% - 80px); /* reserve space for logo + hamburger; adjust if needed */
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    overflow: visible;
+    white-space: normal;
+    text-overflow: clip;
+  }
+
+  /* desktop full title hidden on mobile; use short-title instead */
+  .logo-text .full-title { display: none; }
+
+  .logo-text .short-title {
+    display:inline-block;
+    font-weight:700;
+    font-size:15px;
+    line-height:1;
+    color:#fff;
+    white-space:nowrap; /* keep 'PTI' on one line */
+    margin:0;
+    overflow:visible;
+  }
+
+  /* Subtitle should wrap normally so it displays fully */
+  .logo-text {
+    display:block;
+    font-size:12px;
+    line-height:1.1;
+    color: rgba(255,255,255,0.95);
+    white-space: normal;
+    overflow: visible;
+    margin: 0;
+  }
+
+  .subtitle{
+    display: none;
+  }
+
+  /* show hamburger and pin it to the right vertically centered */
+  .mobile-menu-btn {
+    display: block;
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2000;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+  }
+
+  /* hide desktop nav */
+  .nav-menu { display: none; }
+
+  /* make major content flow single-column on mobile */
+  .feature-card { width: 100%; }
+  .footer-col { width: 100%; }
+  .hero-content h2 { font-size: 2rem; }
+  .hero-content p { font-size: 1rem; }
+  .hero { height: 400px; }
+
+  /* mission/programme/news stacks */
+  .mission-vision, .programme-list, .news-list {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* -------------------------
+   Responsive: extra-small (phones)
+   ------------------------- */
+@media (max-width: 480px) {
+  .logo-text h1 { font-size: 20px; } /* if full title ever shows on very small devices */
+  .hero-content h2 { font-size: 1.8rem; }
+  .btn { padding: 10px 20px; font-size: 14px; }
+  .quick-link-item { width: 100%; margin: 10px 0; }
+  .step { width: 100%; margin: 15px 0; }
+  .testimonial { width: 100%; }
+  .sidebar { width: 250px; left: -250px; }
+}
